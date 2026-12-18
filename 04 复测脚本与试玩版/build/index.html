@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- TapTap 战绩榜：创建榜单后把 leaderboardOpenId 填入 content -->
+    <meta name="taptap-leaderboard-id" content="525tmlap1s9eoktanv" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>王国远征 · 奇幻军团</title>
+    <meta name="description" content="穿过军旗之门，壮大你的奇幻军团，击退怪物与巨魔首领，升级营地并开启下一次王国远征。" />
+    <meta name="theme-color" content="#e9d7ae" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="王国远征 · 奇幻军团" />
+    <meta property="og:description" content="拖动军团选择军旗之门，穿越奇幻王国，一路击退怪物与巨魔首领。" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preload" href="./fonts/ZCOOLKuaiLe.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="./art/valley.svg" as="image" />
+    <script type="module" crossorigin src="./assets/index-BjPL8HfC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C1MMwhA2.css">
+  </head>
+  <body>
+    <svg id="icons" aria-hidden="true">
+      <defs>
+        <symbol id="loot-horn" viewBox="0 0 96 96">
+          <path d="M12 73Q61 85 47 29L79 18Q108 91 13 82Z" fill="#fff3ba"/>
+          <path d="M26 76Q82 73 66 23L79 18Q105 87 26 80Z" fill="#d89244" stroke="none"/>
+          <path d="M43 35L82 21L77 10L38 25ZM9 69L19 70L19 85L8 85ZM45 50L76 42L75 54L47 60Z" fill="#ffb531"/>
+          <path d="M50 53L59 40L73 48L63 61Z" fill="#2ccde1"/>
+          <path d="M17 31L20 41L30 44L20 47L17 57L14 47L4 44L14 41Z" fill="#fffac4" stroke="none"/>
+        </symbol>
+        <symbol id="loot-ruby" viewBox="0 0 96 96">
+          <path d="M7 40L25 16H69L89 40L48 84Z" fill="#ca234e"/>
+          <path d="M7 40L25 16H69L89 40Z" fill="#ff966e"/>
+          <path d="M28 40L46 16L69 40L48 84Z" fill="#ff4460"/>
+          <path d="M11 39L26 20L30 26L22 36ZM32 39L47 20L51 25L43 38Z" stroke="none" fill="#fffad0"/>
+          <path d="M75 4L79 14L89 18L79 21L75 32L72 21L61 18L72 14Z" fill="#fffaaf" stroke="none"/>
+        </symbol>
+        <symbol id="loot-hourglass" viewBox="0 0 96 96">
+          <g transform="rotate(12 48 48)">
+            <path d="M23 15H73Q75 38 55 48Q75 61 73 81H23Q20 62 41 48Q20 32 23 15Z" fill="#d5feff"/>
+            <path d="M31 29H65L48 48ZM30 75L48 59L66 75Z" stroke="none" fill="#7644bd"/>
+            <path d="M48 44V65" stroke="#944cdb"/>
+            <path d="M19 8H77V19H19ZM19 77H77V88H19Z" fill="#ffda57"/>
+            <path d="M18 20V77M78 20V77" stroke-width="6"/>
+            <path d="M18 20V77M78 20V77" stroke-width="2" stroke="#ffbf3c"/>
+          </g>
+        </symbol>
+        <symbol id="i-star" viewBox="0 0 24 24"><path d="M14 2l1.9 7.1L22 12l-6.1 2.1L13 22l-2.2-7.9L4 12l6.8-2.9Z"/><path d="M2 5h5M4.5 2.5v5"/></symbol>
+        <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 16 16 4l4 4-12 12-5 1zM13 7l4 4M4 16l4 4"/></symbol>
+        <symbol id="i-army" viewBox="0 0 24 24">
+          <path d="M5 12a7 7 0 0114 0v3H5v-3z" />
+          <path d="M5 15h14v3.5H5zM9.5 12h5" />
+        </symbol>
+        <symbol id="i-coin" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="8" />
+          <path d="M12 7.2l1.4 3 3.3.4-2.4 2.2.7 3.2-3-1.7-3 1.7.7-3.2-2.4-2.2 3.3-.4z" />
+        </symbol>
+        <symbol id="i-shard" viewBox="0 0 24 24">
+          <path d="M3 10 11 2 21 5 17 16 7 22Z" fill="#7ceeff" stroke="#213257"/>
+          <path d="M3 10 11 2 21 5 11 8Z" fill="#f3ffff" stroke="none"/>
+          <path d="M7 22 11 8 21 5 17 16Z" fill="#27b8fa" stroke="none"/>
+          <path d="M7 22 14 14 21 5 17 16Z" fill="#4f59cd" stroke="none"/>
+          <path d="m4 10 7-2 9-3M11 8 7 21" stroke="#ebffff" stroke-width="1.3"/>
+        </symbol>
+        <symbol id="i-sword" viewBox="0 0 24 24">
+          <path d="M20 4l-9 9M20 4l-2 6-4-4 6-2zM11 13l-3-3M8 10l-4 4 6 6 4-4" />
+        </symbol>
+        <symbol id="i-bow" viewBox="0 0 24 24">
+          <path d="M6 3c7 1 11 6 11 13M6 3l9 12M17 16l4 4M4 20l3-3" />
+        </symbol>
+        <symbol id="i-banner" viewBox="0 0 24 24">
+          <path d="M6 21V3M6 4h11l-2 3 2 3H6" />
+        </symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24">
+          <path d="M12 3l7 3v6c0 5-3.5 7.5-7 9-3.5-1.5-7-4-7-9V6l7-3z" />
+          <path d="M12 7v8" />
+        </symbol>
+        <symbol id="i-helm" viewBox="0 0 24 24">
+          <path d="M5 12a7 7 0 0114 0v3H5v-3z" />
+          <path d="M5 15h14v3H5zM9 12h6" />
+        </symbol>
+        <symbol id="i-flag" viewBox="0 0 24 24">
+          <path d="M6 21V3" />
+          <path d="M6 4h12l-2.6 4L18 12H6" />
+        </symbol>
+        <symbol id="i-pause" viewBox="0 0 24 24">
+          <path d="M8 5v14M16 5v14" />
+        </symbol>
+        <symbol id="i-sound" viewBox="0 0 24 24">
+          <path d="M4 10v4h3l5 4V6L7 10H4z" />
+          <path d="M16 9c1.5 1.5 1.5 4.5 0 6M19 6c3 3 3 9 0 12" />
+        </symbol>
+        <symbol id="i-mute" viewBox="0 0 24 24">
+          <path d="M4 10v4h3l5 4V6L7 10H4z" />
+          <path d="M16 9l5 6M21 9l-5 6" />
+        </symbol>
+        <symbol id="i-back" viewBox="0 0 24 24">
+          <path d="M14 5l-7 7 7 7" />
+        </symbol>
+        <symbol id="i-crown" viewBox="0 0 24 24">
+          <path d="M4 18l-1-9 5 4 4-7 4 7 5-4-1 9H4z" />
+          <path d="M4 21h16" />
+        </symbol>
+        <symbol id="i-cards" viewBox="0 0 24 24">
+          <path d="M5 19L2 5l11-2 .6 2M10 5l12 3-3.5 14-12-3z"/>
+          <path fill="currentColor" stroke="none" d="M15 8l.7 4 3.4 2-4 1-2.2 3.6-.6-4-3.5-2.1 4-1z"/>
+        </symbol>
+      </defs>
+    </svg>
+
+    <div id="app">
+      <canvas id="stage" aria-label="王国远征游戏画面"></canvas>
+      <div id="grain" aria-hidden="true"></div>
+
+      <div id="hud" class="layer" hidden>
+        <div class="hud-top">
+          <div class="chip">
+            <svg class="ico"><use href="#i-flag" /></svg>
+            <div class="chip-txt"><b id="hud-dist">0</b><small>米</small></div>
+          </div>
+          <div class="chip">
+            <svg class="ico"><use href="#i-army" /></svg>
+            <div class="chip-txt"><b id="hud-army">12</b><small>军团</small></div>
+          </div>
+          <div class="hud-right">
+            <div class="chip gold"><svg class="ico"><use href="#i-coin" /></svg><b id="hud-gold">0</b></div>
+            <button class="icon-btn" id="btn-mute" aria-label="静音">
+              <svg class="ico"><use href="#i-sound" /></svg>
+            </button>
+            <button class="icon-btn" id="btn-pause" aria-label="暂停">
+              <svg class="ico"><use href="#i-pause" /></svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="buffbar"></div>
+
+        <div class="streak" aria-label="战斗战绩">
+          <div class="kill-chip">
+            <svg aria-hidden="true" viewBox="0 0 30 30" stroke="#2d1c3a" stroke-linejoin="round" stroke-width="2">
+              <path fill="#fff3c5" d="M7 20Q2 18 3 11C4 0 25 0 27 11Q28 18 23 20L21 26H9Z"/>
+              <path fill="#302349" d="M7 12L13 14Q10 21 7 12ZM23 12L17 14Q20 21 23 12Z"/>
+              <path d="M13 23v3m4-3v3M6 8Q9 5 12 5" fill="none" stroke-linecap="round"/>
+            </svg>
+            击破 <b id="hud-kills">0</b>
+          </div>
+          <div id="streak-chain" hidden>
+            <div class="streak-label"><b id="hud-combo"></b><span>连斩</span></div>
+            <i class="streak-track"><i id="combo-fill"></i></i>
+          </div>
+          <div id="streak-frenzy" hidden>
+            <span>狂热 · 齐射加速</span>
+            <i class="streak-track"><i id="frenzy-fill"></i></i>
+          </div>
+        </div>
+
+        <div class="route-status" aria-label="远征进度">
+          <div class="route-label"><span id="route-region">翠叶林海</span><small id="route-goal">距首领 450 米</small></div>
+          <div class="route-track"><i id="route-fill"></i></div>
+          <div id="field-rank">
+            <b id="field-level"></b><i><i id="merit-bar"></i></i><span id="field-merit"></span>
+          </div>
+        </div>
+
+        <div id="bossbar" hidden>
+          <div class="boss-head">
+            <span class="boss-tag" id="boss-tag">首领</span>
+            <span id="boss-name">巨魔督军 · 格罗姆</span>
+            <span id="boss-hp">100%</span>
+          </div>
+          <div class="boss-track"><i id="boss-fill"></i></div>
+        </div>
+
+        <button id="skill-button" class="skill-button" type="button" aria-label="战技充能中">
+          <span class="skill-ring"><span class="skill-core"><svg class="ico"><use href="#i-sword" /></svg><b id="skill-state">50%</b></span></span>
+          <span class="skill-name" id="skill-name">圣盾冲锋</span>
+        </button>
+
+        <div id="hint">左右拖动选旗，自动向正前方齐射</div>
+      </div>
+      <div id="toast" role="status"></div>
+      <div id="title" class="screen title-screen">
+        <section class="title-scene" aria-label="奇幻远征军">
+          <div class="game-logo">
+            <img src="./art/crest.svg" alt="" />
+            <h1 aria-label="王国远征"><span>王</span><span>国</span><span>远</span><span>征</span></h1>
+            <div class="ribbon">奇幻军团</div>
+          </div>
+          <canvas id="hero-art" width="1200" height="600" aria-hidden="true"></canvas>
+        </section>
+        <div class="panel title-panel">
+          <h2 class="war-table"><span>选择远征战术</span></h2>
+          <div class="tactic-grid" role="group" aria-label="选择远征战术">
+            <button class="tactic-card" type="button" data-tactic="guard" aria-pressed="false">
+              <span class="tactic-portrait"><canvas id="tactic-guard" width="200" height="175"></canvas></span>
+              <b>圣盾军阵</b><span class="tactic-check" aria-hidden="true">✓</span>
+              <small>骑士反击伤害 +50%</small>
+            </button>
+            <button class="tactic-card" type="button" data-tactic="volley" aria-pressed="false">
+              <span class="tactic-portrait"><canvas id="tactic-volley" width="200" height="175"></canvas></span>
+              <b>风暴箭阵</b><span class="tactic-check" aria-hidden="true">✓</span>
+              <small>弓手攻速 +25%</small>
+            </button>
+            <button class="tactic-card" type="button" data-tactic="nova" aria-pressed="false">
+              <span class="tactic-portrait"><canvas id="tactic-nova" width="200" height="175"></canvas></span>
+              <b>星陨法阵</b><span class="tactic-check" aria-hidden="true">✓</span>
+              <small>法师伤害 +60%</small>
+            </button>
+          </div>
+          <div class="tactic-detail" aria-live="polite"><svg class="ico"><use id="detail-icon" href="#i-shield"/></svg><b id="detail-skill"></b><span id="detail-desc"></span></div>
+          <div class="title-legion">
+            <label class="name-row">
+              <input id="name-input" maxlength="10" aria-label="远征军名号" value="无名远征军" autocomplete="off" spellcheck="false" />
+              <svg class="ico"><use href="#i-pencil"/></svg>
+            </label>
+            <button id="btn-armory">
+              <svg class="ico"><use href="#i-shield"/></svg>军团成长 <b id="title-level">Lv.1</b>
+              <i><i id="title-merit"></i></i>
+            </button>
+          </div>
+          <div class="best-row">
+            <span><svg class="ico"><use href="#i-crown"/></svg>最远 <b id="best-dist">0</b> 米</span>
+            <i></i><span><svg class="ico"><use href="#i-coin"/></svg>金币 <b id="camp-gold">0</b></span>
+          </div>
+          <button id="btn-start" class="big-btn"><svg class="ico"><use href="#i-flag"/></svg><span>开始远征</span><small id="title-front"></small></button>
+          <div class="row2 court-links">
+            <button id="btn-summon" class="sub-btn"><svg class="ico"><use href="#i-cards"/></svg>抽卡<small id="free-tag">首抽免费</small></button>
+            <button id="btn-heroes" class="sub-btn"><svg class="ico"><use href="#i-crown"/></svg>角色<small id="hero-tag" hidden></small></button>
+          </div>
+          <div class="row2">
+            <button id="btn-camp" class="sub-btn"><svg class="ico"><use href="#i-banner" /></svg>营地强化</button>
+            <button id="btn-board" class="sub-btn"><svg class="ico"><use href="#i-crown" /></svg>战绩榜</button>
+          </div>
+        </div>
+        <button class="icon-btn" id="title-mute" aria-label="静音"></button>
+        <p class="direction"><span>拖动或按 A / D 移动　·　空格释放战技</span><span>左右拖动选择军旗　·　点亮后释放战技</span></p>
+      </div>
+
+      <div id="armory" class="screen" hidden>
+        <div class="arsenal">
+          <header class="screen-head">
+            <button class="back-btn" id="armory-back" aria-label="返回"><svg class="ico"><use href="#i-back"/></svg></button>
+            <h2>军团成长</h2>
+            <div class="wallet"><svg class="ico"><use href="#i-coin"/></svg><b id="armory-gold"></b></div>
+          </header>
+          <section id="legion-overview" aria-label="军团实力"></section>
+          <nav id="armory-tabs" aria-label="军团成长分类">
+            <button data-tab="forge">军械锻造</button>
+            <button data-tab="awaken">军团觉醒</button>
+            <button data-tab="front">出征战区</button>
+          </nav>
+          <button class="big-btn" id="armory-start"></button>
+          <div id="armory-content"></div>
+        </div>
+      </div>
+
+      <div id="court" class="screen" hidden>
+        <header class="screen-head">
+          <button class="back-btn" id="court-back" aria-label="返回"><svg class="ico"><use href="#i-back"/></svg></button>
+          <h2 id="court-title">国王召唤</h2>
+          <div class="wallet"><svg class="ico"><use href="#i-coin"/></svg><b id="court-gold">0</b></div>
+          <button id="court-switch" class="sub-btn">角色</button>
+        </header>
+        <section id="summon" aria-label="抽卡">
+          <div id="summon-stage" aria-live="polite"></div>
+          <div class="draw-footer">
+            <div id="pity-line"></div>
+            <div class="draw-actions">
+              <button type="button" id="draw-one" class="big-btn"></button>
+              <button type="button" id="draw-ten" class="big-btn"></button>
+            </div>
+            <button id="ad-draw" class="ad-btn" hidden></button>
+            <p id="draw-info">十连必得史诗或传说整卡</p>
+          </div>
+        </section>
+        <section id="heroes" aria-label="角色" hidden>
+          <div id="hero-detail" aria-live="polite"></div>
+          <div class="hero-library">
+            <div class="collection-title"><b>国王图鉴</b><span id="hero-count"></span></div>
+            <div id="hero-grid"></div>
+          </div>
+        </section>
+      </div>
+
+      <div id="camp" class="screen" hidden>
+        <div class="screen-head">
+          <button class="back-btn" id="camp-back" aria-label="返回"><svg class="ico"><use href="#i-back" /></svg></button>
+          <h2>营地强化</h2>
+          <div class="wallet"><svg class="ico"><use href="#i-coin" /></svg><b id="camp-gold-2">0</b></div>
+        </div>
+        <div id="camp-tabs" role="group" aria-label="强化分类"></div>
+        <div id="upgrade-list" class="upgrade-list">
+          <div id="camp-batch">
+            <span>每 25 级额外获得 5 级效果</span>
+            <div role="group" aria-label="百级强化每次购买等级">
+              <button data-step="1">+1</button>
+              <button data-step="5">+5</button>
+              <button data-step="10">+10</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="board" class="screen" hidden>
+        <div class="screen-head">
+          <button class="back-btn" id="board-back" aria-label="返回"><svg class="ico"><use href="#i-back" /></svg></button>
+          <div>
+            <h2>战绩榜</h2>
+            <p>本地记录 · 最远十次远征</p>
+          </div>
+          <div class="wallet"><svg class="ico"><use href="#i-crown" /></svg><b id="board-best">0</b><small>米</small></div>
+        </div>
+        <div id="board-status" role="status"></div>
+        <ol id="score-list" class="score-list"></ol>
+        <p class="empty-note" id="board-empty">还没有远征记录，去插下第一面旗吧。</p>
+      </div>
+
+      <div id="pause" class="screen dim" hidden>
+        <div class="panel small-panel">
+          <h2>扎营休整</h2>
+          <p class="pause-line">军团已推进 <b id="pause-dist">0</b> 米</p>
+          <p id="pause-roster"></p>
+          <p id="pause-king"></p>
+          <p id="pause-growth"></p>
+          <p id="pause-relics" hidden></p>
+          <p id="pause-flags" hidden></p>
+          <p class="strategy-note">投石时站在金色「反」区，地面攻击时移到绿色「避」区。从第 9 关起，反弹和闪避地面攻击累计 3 次可破甲。下一击追加全军伤害，最高为首领最大生命的 8%。</p>
+          <button id="btn-resume" class="big-btn"><span>继续远征</span></button>
+          <div class="row2">
+            <button id="btn-quit" class="sub-btn">撤回营地</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="reward" class="screen dim" hidden>
+        <section aria-label="选择战利品" class="reward-box">
+          <img src="./art/crest.svg" alt="" />
+          <h2>首领已击败</h2>
+          <p id="loot-next"></p>
+          <div id="loot-options"></div>
+          <div id="loot-growth"></div>
+          <button id="ad-loot" class="ad-btn" hidden>▶ 看广告 · 三件全拿</button>
+          <button id="loot-exit" class="sub-btn">带金币回营</button>
+        </section>
+      </div>
+      <div id="revive" class="screen dim" hidden>
+        <div class="panel over-panel">
+          <h2>军团全灭</h2>
+          <p>恢复 50% 兵力，继续本次远征</p>
+          <button id="ad-revive" class="ad-btn">▶ 看广告复活 · 每局一次</button>
+          <button id="end-run" class="sub-btn">直接结算</button>
+        </div>
+      </div>
+      <div id="over" class="screen dim" hidden>
+        <div class="panel over-panel">
+          <p class="kicker">远征结束</p>
+          <h2 id="over-title">军团全灭</h2>
+          <div class="over-stats">
+            <div><small>推进距离</small><b id="over-dist">0</b><em>米</em></div>
+            <div><small>击溃敌军</small><b id="over-kills">0</b><em>人</em></div>
+            <div><small>讨伐首领</small><b id="over-bosses">0</b><em>只</em></div>
+            <div><small>带回金币</small><b id="over-gold">0</b><em>枚</em></div>
+          </div>
+          <div class="over-chain"><svg class="ico" aria-hidden="true"><use href="#i-crown"/></svg>最高连斩 <b id="over-combo">0</b></div>
+          <p id="over-summary"></p>
+          <p class="over-best" id="over-best">新的最远纪录！</p>
+          <button id="over-growth"></button>
+          <button id="ad-double" class="ad-btn" hidden></button>
+          <button id="btn-again" class="big-btn"><span>再次远征</span></button>
+          <button id="btn-supply" class="sub-btn" hidden>
+            <span></span><small></small>
+          </button>
+          <div class="row2">
+            <button id="btn-over-camp" class="sub-btn">营地强化</button>
+            <button id="btn-over-title" class="sub-btn">调整战术</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>

@@ -1,0 +1,244 @@
+/* The nameplate and equipment share the original height of the name row. */
+.title-legion {display:grid;grid-template-columns:1fr 1.15fr;gap:9px}
+.title-legion .name-row {padding-inline:7px;min-width:0}
+.title-legion .name-row input {width:100%;font-size:clamp(13px,1.3vw,17px)}
+#btn-armory,#over-growth {
+  position:relative;display:flex;align-items:center;justify-content:center;gap:.35em;
+  border:2px solid #382237;border-radius:12px;box-shadow:inset 0 2px #5ec1d2,0 2px #312642;
+  background:linear-gradient(#2c7ba2,#23447b);color:#fff3cd;font:inherit;cursor:pointer;
+}
+#btn-armory {padding:2px 4px 6px;font-size:clamp(14px,1.26vw,19px);line-height:1}
+#btn-armory .ico {fill:#ffc744;stroke:#543526}
+#btn-armory b {font:800 .88em var(--caption);color:#ffe884}
+#btn-armory.can-forge::after {content:'';position:absolute;right:0;top:-5px;width:10px;height:10px;border-radius:50%;background:#fb4627;border:2px solid #ffeb8e;box-shadow:0 1px 2px #49202d}
+#btn-armory>i,#over-growth>i,.merit-line>i,#field-rank>i {display:block;border-radius:9px;background:#152440;overflow:hidden}
+.ad-btn {display:block;width:min(100%,360px);margin:10px auto 14px;padding:10px 6px;border-radius:13px;border:2px solid #2c203c;box-shadow:inset 0 2px #c4acff,0 3px #35254e;background:linear-gradient(#9161c7,#573484);color:#fff3bd;font:inherit;font-size:17px;cursor:pointer}
+#ad-draw {padding:6px;margin:6px auto;font-size:15px}
+#reward:has(#ad-loot:not([hidden])) {overflow-y:auto;justify-content:safe center}
+#revive {justify-content:center}
+#revive p {color:#693a29}
+#revive .sub-btn {width:100%}
+#btn-armory>i {position:absolute;inset:auto 8% 3px;height:4px}
+#btn-armory i i,#field-rank i i,.merit-line i i,#over-growth i i {display:block;width:100%;height:100%;transform-origin:left;background:linear-gradient(#a7ffe5,#30dbbb 60%,#18b996)}
+#title-front {font:700 .52em var(--caption);letter-spacing:0;border-left:1px solid #a95f2c;padding-left:.65em;}
+#field-rank {display:flex;align-items:center;gap:6px;color:#ffedab;font:700 11px/1.2 var(--caption);margin-top:4px;white-space:nowrap}
+#field-rank>i {height:5px;flex:1;box-shadow:0 0 0 1px #21162d}
+#field-rank.inspired #field-merit {color:#8bffcc}
+#merit-bar {transition:transform .09s linear}
+#over-growth {margin:12px 0 15px;padding:10px 14px;width:100%;display:grid;grid-template-columns:1fr auto;text-align:left;gap:5px 12px}
+#over-growth>i {height:6px}
+#over-growth span {display:flex;justify-content:space-between;align-items:center;font-size:16px;white-space:nowrap}
+#over-growth em {color:#8bffcf;font:700 13px var(--caption)}
+#over-growth small {font:600 12px var(--caption);color:#fff8e4}
+#over-growth strong {grid-area:1/2/5/3;color:#ffde69;font-size:18px}
+#btn-supply:not([hidden]) {
+  margin-top:17px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-evenly;gap:3px 8px;
+  background:linear-gradient(#5e588f,#463873);box-shadow:inset 0 2px #968bc3,0 3px #372745;
+  width:100%;padding:9px 6px;font-size:16px;
+}
+#btn-supply small {font:700 12px var(--caption);color:#ffea8a}
+#btn-supply:not([hidden])+.row2 {margin-top:11px}
+#btn-again {font-size:clamp(19px,5.6vw,25px)}
+.over-panel {max-width:100%}
+.over-stats b {overflow-wrap:anywhere}
+@media(min-width:816px) {
+  .over-stats em {display:block;margin:1px 0 0}
+}
+#loot-growth {margin:19px auto 0;width:max-content;max-width:100%;color:#ceffed;border:2px solid #78c9bf;border-radius:12px;padding:6px 13px;background:#1b334ee6;font:700 14px var(--caption);text-shadow:none}
+#loot-exit {margin-top:16px}
+#pause-growth {color:#155d66;font-size:15px}
+#armory {
+  background:linear-gradient(180deg,#18294888,#16213ba8),url('/art/valley.svg') left center / cover no-repeat;
+  overflow-y:auto;scrollbar-gutter:auto;justify-content:flex-start;padding-bottom:0;
+}
+.arsenal {width:min(100%,900px);margin:auto;position:relative;display:flex;flex-direction:column;flex:none;gap:13px;padding:3px 1px max(19px,env(safe-area-inset-bottom))}
+.arsenal .screen-head {max-width:none;margin:0;padding:9px 15px}
+.arsenal h2 {color:#472439;text-shadow:1px 2px #fff9da}
+.arsenal .wallet {white-space:nowrap;font:800 18px var(--caption)}
+#legion-overview {
+  display:flex;gap:17px;align-items:center;border:3px solid var(--navy);border-radius:19px;
+  background:radial-gradient(ellipse at top left,#34658e,#20365c 70%);padding:12px 20px;
+  color:#fff5d4;box-shadow:inset 0 0 0 2px #edaf59,0 4px #17122e8a;
+}
+.rank-crest {
+  flex:none;display:grid;place-items:center;align-content:center;gap:1px;
+  width:76px;height:84px;background:linear-gradient(130deg,#fffbaa,#f1a32b 55%,#ffdd70);
+  clip-path:polygon(0 11%,50% 0,100% 11%,94% 74%,50% 100%,6% 74%);
+  position:relative;isolation:isolate;padding-bottom:8px;
+}
+.rank-crest::before {content:'';position:absolute;inset:5px;clip-path:inherit;background:linear-gradient(#e75c37,#861544);z-index:-1}
+.rank-crest .ico {width:29px;height:29px;fill:#ffda45;stroke:#662530}
+.rank-crest b {font:900 16px/1 var(--caption);text-shadow:0 2px #6c1c3b}
+.merit-line {flex:1;min-width:0}
+.merit-line div {display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:19px}
+.merit-line strong {font:800 14px var(--caption);color:#96ffdd}
+.merit-line>i {border:2px solid #121c37;height:14px;margin:7px 0;background:#142542}
+.merit-line small {font:600 13px/1.4 var(--caption);color:#fadb8a}
+.legion-figures {width:49%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;font-size:16px}
+.legion-figures div {border-left:1px solid #b1dfeb63;display:grid;gap:5px}
+.legion-figures b {font:900 18px/1.15 var(--caption);color:#ffdc6b}
+#armory-tabs {display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#armory-tabs button,.armory-tools button {
+  cursor:pointer;background:linear-gradient(#456690,#293b63);color:#fff7d3;border:2px solid #23233e;
+  font:inherit;border-radius:12px;box-shadow:inset 0 2px #769abb,0 3px #19203d;padding:10px 4px;font-size:19px;
+}
+#armory-tabs button[aria-pressed=true],.armory-tools button[aria-pressed=true] {
+  background:linear-gradient(#fff29c,#ffbb40);color:#56231b;box-shadow:inset 0 0 0 2px #fff4ad,0 3px #663237;
+}
+#armory-content {display:grid;gap:10px;min-width:0}
+.armory-tools {display:flex;gap:5px;align-items:center;justify-content:space-between;color:#fffbe5;font:700 14px/1.4 var(--caption);text-shadow:0 1px 3px #221b32;padding:2px}
+.armory-tools>div {display:flex;gap:4px}
+.armory-tools button {padding:4px 10px;border-radius:9px;font-size:14px;min-width:44px}
+.gear-grid,.talent-grid,.front-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gear-piece,.talent-grid article,.front-grid button {
+  position:relative;border-radius:16px;border:3px solid #24213e;
+  box-shadow:inset 0 0 0 2px #fdcd73,0 3px #281f37a8;
+  background:linear-gradient(160deg,#fffce3,#ffe79d);padding:12px;
+  color:#512932;display:grid;align-items:center;text-align:left;gap:9px;
+}
+.gear-piece {grid-template-columns:70px 1fr auto}
+.weapon {
+  --tone:#ce3d3d;aspect-ratio:1;position:relative;display:grid;place-items:center;padding:3px;
+  background:radial-gradient(ellipse,#fffaac9c,transparent 70%),repeating-conic-gradient(#ffffff25 0 12deg,transparent 12deg 24deg),var(--tone);
+  border:2px solid #332341;border-radius:14px;box-shadow:inset 0 0 0 2px #ffdf82,0 2px #9f5c31;
+}
+.weapon svg {width:100%;display:block;filter:drop-shadow(0 2px #3521436b)}
+[data-gear=bow] .weapon {--tone:#14957f}
+[data-gear=wand] .weapon {--tone:#8e4cce}
+[data-gear=sword] .weapon {--tone:#3973c4}
+[data-gear=drum] .weapon {--tone:#e87128}
+[data-gear=spear] .weapon {--tone:#1d89b5}
+.weapon small {position:absolute;bottom:-5px;display:flex;justify-content:center;gap:3px}
+.weapon small i {width:10px;height:10px;transform:rotate(45deg);background:#50384a;border:1.6px solid #311f32;border-radius:2px}
+.weapon small i.lit {background:#ffbf27;box-shadow:inset 2px 2px #fff584}
+.arsenal h3 {font-size:21px;font-weight:400;margin:0}
+.arsenal h3 small {font:800 14px var(--caption);color:#966031;white-space:nowrap}
+.gear-info div {margin-top:5px;color:#643f2e;font:600 13px/1.5 var(--caption)}
+.gear-info strong {color:#067053}
+.gear-piece button {
+  cursor:pointer;display:grid;place-items:center;gap:4px;padding:8px 5px;font:inherit;font-size:17px;color:#592314;
+  min-width:87px;background:linear-gradient(#fff183,#ffa82d);border:2px solid #412036;border-radius:12px;
+  box-shadow:inset 0 0 0 2px #fff5a1,0 3px #914124;
+}
+.gear-piece button:disabled {background:#dbcead;color:#6d5b50;box-shadow:inset 0 1px #fff1ce,0 3px #87705d;border-color:#664744;cursor:default}
+.gear-piece button small {display:flex;align-items:center;gap:2px;font:800 13px/1 var(--caption)}
+.gear-piece button .ico {fill:#ffe564}
+.gear-piece p {display:flex;align-items:center;gap:5px;grid-column:1/-1;border-top:1px dashed #b47a52a3;padding-top:7px;margin:3px 0 0;font:600 12px/1.4 var(--caption);color:#765032}
+.gear-piece p.learned {color:#12604f}
+.gear-piece p small {margin-left:auto;white-space:nowrap;font-size:11px}
+.gear-piece p .ico {fill:#ffb832;stroke:#995315;font-size:14px}
+.talent-grid article,.front-grid button {font:inherit;grid-template-columns:44px 1fr;background:linear-gradient(#fffde9,#e6d4b6);box-shadow:inset 0 0 0 2px #f9ebcc,0 3px #171b3988;}
+.talent-grid .ico,.front-grid button>span {border:2px solid var(--navy);border-radius:13px;background:#7b7585;color:#fff0c7;width:44px;height:44px;padding:7px}
+.talent-grid p,.front-grid p {font:600 13px/1.45 var(--caption);margin:4px 0 0}
+.talent-grid article.obtained,.front-grid button[aria-pressed=true] {background:linear-gradient(160deg,#f0fff3,#beefc5);box-shadow:inset 0 0 0 2px #69bc92,0 3px #145442}
+.talent-grid .obtained .ico {background:#108576}
+.talent-grid article.upcoming {background:linear-gradient(#fff6ce,#ffdd79);box-shadow:inset 0 0 0 3px #ffae28,0 3px #9e582c}
+.talent-grid .upcoming .ico {background:#c94d29}
+.front-grid button {grid-template-columns:44px 1fr auto;cursor:pointer}
+.front-grid button:disabled {cursor:default;filter:saturate(.48);background:#e3dbce}
+.front-grid button>span {background:var(--realm);display:grid;justify-items:center;align-content:center;font:800 14px/1 var(--caption)}
+.front-grid .ico {font-size:16px;fill:#ffb929}
+.front-grid h3 small,.talent-grid h3 small {margin-left:5px}
+.front-grid button>b {font-size:15px;white-space:nowrap}
+.front-grid .standard {font-size:12px;color:#925017}
+.front-grid button:enabled .standard {color:#086555}
+.arsenal-note {margin:0;background:#172341d9;border-radius:12px;color:#fff3ce;padding:10px 12px;font:600 13px/1.65 var(--caption)}
+#power-stats {background:#172341ea;border-radius:12px;color:#fff6cb;padding:9px 14px}
+#power-stats summary {cursor:pointer;color:#97ffda}
+#power-stats div {display:grid;grid-template-columns:repeat(auto-fit,minmax(142px,1fr));gap:6px 14px;margin-top:12px}
+#power-stats span {display:flex;justify-content:space-between;gap:4px;font:600 13px var(--caption)}
+#power-stats b {color:#ffda70}
+#power-stats p {margin:10px 0 0;color:#d2e5ff;font:12px/1.5 var(--caption)}
+#armory .screen-head {position:sticky;top:0;z-index:2}
+#armory-start {margin:0 auto 9px;width:min(350px,90%);font-size:22px;gap:6px;padding:9px 4px;letter-spacing:.04em;z-index:1;filter:drop-shadow(0 5px 5px #1818316b)}
+#app:has(#armory:not([hidden])) #toast {top:18px;bottom:auto;left:50%;transform:translateX(-50%);max-width:90vw}
+#btn-armory:hover,#over-growth:hover,#armory button:enabled:hover {filter:brightness(1.09)}
+#btn-armory:active,#over-growth:active,#armory button:enabled:active {transform:translateY(2px)}
+@media(max-width:850px) {
+  .gear-piece {grid-template-columns:58px 1fr auto;padding:9px;gap:7px}
+  .gear-piece button {font-size:15px;min-width:73px}
+  .gear-info div,.gear-piece button small {font-size:12px}
+  .arsenal h3 {font-size:18px}
+  .arsenal h3 small {font-size:12px}
+  .legion-figures b {font-size:15px}
+}
+@media(min-width:761px) and (max-height:850px) {
+  .arsenal {gap:10px}
+  #legion-overview {padding:5px 18px}
+  .rank-crest {width:62px;height:69px}
+  .rank-crest b {font-size:13px}
+  .arsenal .screen-head {padding-block:5px}
+  #armory-tabs button {padding-block:7px}
+  .gear-grid {gap:8px}
+  .gear-piece {grid-template-columns:57px 1fr auto;padding:8px 12px;gap:6px}
+  .gear-piece p {padding-top:5px}
+  .armory-tools {padding-block:0}
+  #armory-content {gap:8px}
+  #armory-start {font-size:19px}
+}
+@media(max-width:760px) {
+  .arsenal {max-width:520px;gap:10px}
+  .gear-grid,.talent-grid,.front-grid {grid-template-columns:1fr;gap:9px}
+  #legion-overview {display:grid;grid-template-columns:60px 1fr;gap:9px;padding:10px 14px}
+  .legion-figures {width:100%;grid-column:1/-1;border-top:1px solid #ffffff50;padding-top:7px;font-size:13px}
+  .legion-figures div {gap:3px}
+  .legion-figures div:first-child {border:none}
+  .rank-crest {width:60px;height:66px;padding-bottom:5px}
+  .rank-crest b {font-size:13px}
+  .rank-crest .ico {width:22px;height:22px}
+  .merit-line div {font-size:16px}
+  .merit-line strong,.merit-line small,.armory-tools {font-size:12px}
+  .merit-line>i {height:11px;margin:4px 0}
+  .arsenal .screen-head {padding:6px 9px;gap:6px}
+  .arsenal .wallet {font-size:14px;padding-inline:5px;gap:3px}
+  #armory-tabs {gap:5px}
+  #armory-tabs button {font-size:16px;padding:8px 3px}
+  .armory-tools button {font-size:13px;min-width:37px;padding:5px 6px}
+  #armory-start {font-size:18px;padding:8px 4px}
+  .gear-piece p {padding-top:6px}
+}
+@media(max-width:450px) {
+  #armory,#over {padding-inline:8px}
+  .over-panel {padding:16px 12px}
+  #btn-supply:not([hidden]) {font-size:15px}
+  .title-legion .name-row input {font-size:14px}
+  .title-legion .name-row svg {width:14px}
+  #over-growth {padding:9px;gap:5px 7px}
+  #over-growth strong {font-size:15px}
+  #over-growth span {font-size:14px}
+  #over-growth small,#over-growth em {font-size:11px}
+  #field-rank {font-size:10px}
+  #loot-growth {font-size:12px;padding:6px}
+}
+@media(max-width:365px) {
+  #over-growth span {flex-wrap:wrap;gap:2px 6px}
+  #btn-supply:not([hidden]) {font-size:14px;padding:6px 4px}
+  #btn-armory {font-size:13px;gap:4px}
+  .gear-piece {grid-template-columns:45px 1fr auto;gap:6px}
+  .gear-info div,.gear-piece p {font-size:11px}
+  .gear-piece button {min-width:68px;font-size:14px}
+  .weapon small i {width:7px;height:7px}
+  .arsenal h3 {font-size:16px}
+  .arsenal .screen-head h2 {font-size:18px}
+  .arsenal .wallet {font-size:12px}
+  .armory-tools {font-size:11px}
+  .arsenal-note {font-size:12px}
+}
+@media(max-height:650px) and (max-width:815px) {
+  .over-panel {padding-block:10px}
+  .over-panel .kicker {display:none}
+  .over-panel h2 {font-size:23px;margin:0 0 6px}
+  .over-stats {margin-bottom:6px;gap:4px}
+  .over-stats>div {padding:4px 3px}
+  .over-stats b {font-size:18px}
+  #over-summary {margin:6px auto 2px}
+  #over-best {margin:0}
+  #over-growth {margin:6px auto 9px}
+  #btn-again {padding:8px 4px}
+}
+@media(max-height:520px) and (min-width:560px) {
+  #field-rank {margin-top:2px;font-size:10px}
+  #loot-growth {margin-top:10px;padding:4px;font-size:11px}
+  #loot-exit {margin-top:8px}
+}
+@media(prefers-reduced-motion:reduce) {#merit-bar {transition:none}}

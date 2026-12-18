@@ -1,0 +1,40 @@
+[
+  {
+    "id": "desktop",
+    "width": 1366,
+    "height": 768,
+    "chrome": "141.0.7390.77",
+    "date": "2026-12-18T05:51:36.567Z",
+    "paused": true,
+    "resumed": true
+  },
+  {
+    "id": "mobile",
+    "width": 390,
+    "height": 844,
+    "chrome": "141.0.7390.77",
+    "date": "2026-12-18T05:51:39.139Z",
+    "paused": true,
+    "resumed": true
+  },
+  {
+    "id": "control",
+    "width": 390,
+    "height": 844,
+    "chrome": "141.0.7390.77",
+    "date": "2026-12-18T05:51:40.803Z",
+    "loaded": "备份军团",
+    "backup": "{\"v\":4,\"levels\":{},\"name\":\"备份军团\",\"gold\":888}",
+    "after": "备份军团"
+  },
+  {
+    "id": "fault",
+    "width": 390,
+    "height": 844,
+    "chrome": "141.0.7390.77",
+    "date": "2026-12-18T05:51:41.847Z",
+    "loaded": "无名远征军",
+    "backup": "{\"v\":4,\"levels\":\"bad\"}",
+    "after": "无名远征军"
+  }
+]

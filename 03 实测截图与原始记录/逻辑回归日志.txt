@@ -1,0 +1,348 @@
+
+> kingdom-expedition@0.1.0 test
+> node scripts/combat-check.mjs && node scripts/growth-test.mjs
+
+TAP version 13
+# Subtest: Legacy progress, new unlocks, backup recovery and newer save protection
+ok 1 - Legacy progress, new unlocks, backup recovery and newer save protection
+  ---
+  duration_ms: 3.6014
+  type: 'test'
+  ...
+# Subtest: Free draw, insufficient funds and duplicate conversion including at five stars
+ok 2 - Free draw, insufficient funds and duplicate conversion including at five stars
+  ---
+  duration_ms: 0.548
+  type: 'test'
+  ...
+# Subtest: Shard drops do not unlock a king and only matching shards can be spent
+ok 3 - Shard drops do not unlock a king and only matching shards can be spent
+  ---
+  duration_ms: 0.3436
+  type: 'test'
+  ...
+# Subtest: Each rarity has separate recruitment and upgrade thresholds, including exact balances
+ok 4 - Each rarity has separate recruitment and upgrade thresholds, including exact balances
+  ---
+  duration_ms: 5.4695
+  type: 'test'
+  ...
+# Subtest: Four and five stars increase the talent gain, keeping recruitment in whole troops
+ok 5 - Four and five stars increase the talent gain, keeping recruitment in whole troops
+  ---
+  duration_ms: 0.3253
+  type: 'test'
+  ...
+# Subtest: Base rolls split into 73% rare, 25% epic and 2% legendary with half whole cards
+ok 6 - Base rolls split into 73% rare, 25% epic and 2% legendary with half whole cards
+  ---
+  duration_ms: 1.1351
+  type: 'test'
+  ...
+# Subtest: The 30th draw is ordinary and the 60th is a guaranteed legendary whole card
+ok 7 - The 30th draw is ordinary and the 60th is a guaranteed legendary whole card
+  ---
+  duration_ms: 0.6007
+  type: 'test'
+  ...
+# Subtest: Ten-pull floor and legendary counter include free pulls and persist between batches
+ok 8 - Ten-pull floor and legendary counter include free pulls and persist between batches
+  ---
+  duration_ms: 0.2191
+  type: 'test'
+  ...
+# Subtest: Legendary and epic shards do not satisfy card guarantees, duplicate whole cards do
+ok 9 - Legendary and epic shards do not satisfy card guarantees, duplicate whole cards do
+  ---
+  duration_ms: 0.5148
+  type: 'test'
+  ...
+# Subtest: All 48 camp IDs are unique and all 12 obtainable kings grant increasing bonuses
+ok 10 - All 48 camp IDs are unique and all 12 obtainable kings grant increasing bonuses
+  ---
+  duration_ms: 6.0526
+  type: 'test'
+  ...
+# Subtest: An equipped king stacks with training on the road, on banners and at boss rewards
+ok 11 - An equipped king stacks with training on the road, on banners and at boss rewards
+  ---
+  duration_ms: 9.3284
+  type: 'test'
+  ...
+# Subtest: Automatic fire needs no target or input. Movement affects only the next volley
+ok 12 - Automatic fire needs no target or input. Movement affects only the next volley
+  ---
+  duration_ms: 4.0541
+  type: 'test'
+  ...
+# Subtest: A pack leaving the firing line evades both arrows and magic
+ok 13 - A pack leaving the firing line evades both arrows and magic
+  ---
+  duration_ms: 0.635
+  type: 'test'
+  ...
+# Subtest: A shot hits the nearest pack entering its path, even across a long frame
+ok 14 - A shot hits the nearest pack entering its path, even across a long frame
+  ---
+  duration_ms: 0.6024
+  type: 'test'
+  ...
+# Subtest: Each arrow carries its share of damage and magic splashes only at impact
+ok 15 - Each arrow carries its share of damage and magic splashes only at impact
+  ---
+  duration_ms: 0.5373
+  type: 'test'
+  ...
+# Subtest: A missed boss takes no damage until the legion lines up. Both reinforcement waves fire once
+ok 16 - A missed boss takes no damage until the legion lines up. Both reinforcement waves fire once
+  ---
+  duration_ms: 4.0867
+  type: 'test'
+  ...
+# Subtest: Opening choices, shared lane edges and screen widths
+ok 17 - Opening choices, shared lane edges and screen widths
+  ---
+  duration_ms: 41.2991
+  type: 'test'
+  ...
+# Subtest: The same cadence offers all six special banners once per eligible rotation
+ok 18 - The same cadence offers all six special banners once per eligible rotation
+  ---
+  duration_ms: 7.792
+  type: 'test'
+  ...
+# Subtest: Banner preview follows the legion and clears on crossing without applying anything early
+ok 19 - Banner preview follows the legion and clears on crossing without applying anything early
+  ---
+  duration_ms: 0.4678
+  type: 'test'
+  ...
+# Subtest: Piercing arrows damage only the first two distinct ranks, even in one long frame
+ok 20 - Piercing arrows damage only the first two distinct ranks, even in one long frame
+  ---
+  duration_ms: 0.9431
+  type: 'test'
+  ...
+# Subtest: Split volleys keep one normal orb and two weaker flanking orbs until expiration
+ok 21 - Split volleys keep one normal orb and two weaker flanking orbs until expiration
+  ---
+  duration_ms: 4.9017
+  type: 'test'
+  ...
+# Subtest: Frost stops enemy movement and incoming shots, and pauses preserve its timer
+ok 22 - Frost stops enemy movement and incoming shots, and pauses preserve its timer
+  ---
+  duration_ms: 2.9338
+  type: 'test'
+  ...
+# Subtest: Drums cap at full energy and blessings only block two damaging attacks, never traps
+ok 23 - Drums cap at full energy and blessings only block two damaging attacks, never traps
+  ---
+  duration_ms: 0.7646
+  type: 'test'
+  ...
+# Subtest: Rally counts new kills in tens, respects the army cap and resets on restart
+ok 24 - Rally counts new kills in tens, respects the army cap and resets on restart
+  ---
+  duration_ms: 0.4344
+  type: 'test'
+  ...
+# Subtest: Skills on a second touch cannot release the movement finger, pausing clears held inputs
+ok 25 - Skills on a second touch cannot release the movement finger, pausing clears held inputs
+  ---
+  duration_ms: 0.4281
+  type: 'test'
+  ...
+# Subtest: Recruitment caps at 120 and pays one coin per three excess troops
+ok 26 - Recruitment caps at 120 and pays one coin per three excess troops
+  ---
+  duration_ms: 0.4862
+  type: 'test'
+  ...
+# Subtest: Boss milestones advance through all four variants and repeat
+ok 27 - Boss milestones advance through all four variants and repeat
+  ---
+  duration_ms: 7.3774
+  type: 'test'
+  ...
+# Subtest: A melee pack receives one knight counter and knockback
+ok 28 - A melee pack receives one knight counter and knockback
+  ---
+  duration_ms: 0.9231
+  type: 'test'
+  ...
+# Subtest: All three skills wait for the boss entrance and cannot be double cast
+ok 29 - All three skills wait for the boss entrance and cannot be double cast
+  ---
+  duration_ms: 16.7152
+  type: 'test'
+  ...
+# Subtest: Paused resize preserves a falling rock, grazing reflects it, direct hits cost troops
+ok 30 - Paused resize preserves a falling rock, grazing reflects it, direct hits cost troops
+  ---
+  duration_ms: 7.9618
+  type: 'test'
+  ...
+# Subtest: Golden zones anticipate cooldown and count reflected rocks separately from melee
+ok 31 - Golden zones anticipate cooldown and count reflected rocks separately from melee
+  ---
+  duration_ms: 1.9969
+  type: 'test'
+  ...
+# Subtest: Later waves increase unit health, flank size and pressure after the first boss rotation
+ok 32 - Later waves increase unit health, flank size and pressure after the first boss rotation
+  ---
+  duration_ms: 0.9289
+  type: 'test'
+  ...
+# Subtest: Four distinct boss rotations repeat and each strike has a readable, non-overlapping warning
+ok 33 - Four distinct boss rotations repeat and each strike has a readable, non-overlapping warning
+  ---
+  duration_ms: 6.3995
+  type: 'test'
+  ...
+# Subtest: Smash locks the opposite side, spikes leave the middle open, both hit once and cannot be parried
+ok 34 - Smash locks the opposite side, spikes leave the middle open, both hit once and cannot be parried
+  ---
+  duration_ms: 10.7777
+  type: 'test'
+  ...
+# Subtest: Enrage speeds up attacks but leaves a reachable lane after a paused resize
+ok 35 - Enrage speeds up attacks but leaves a reachable lane after a paused resize
+  ---
+  duration_ms: 2.0398
+  type: 'test'
+  ...
+# Subtest: Guard absorbs ground hits, nova freezes their timers and victory cancels pending damage
+ok 36 - Guard absorbs ground hits, nova freezes their timers and victory cancels pending damage
+  ---
+  duration_ms: 5.8793
+  type: 'test'
+  ...
+# Subtest: Boss reward is paid once, milestones advance, quitting and defeat settle correctly
+ok 37 - Boss reward is paid once, milestones advance, quitting and defeat settle correctly
+  ---
+  duration_ms: 3.1249
+  type: 'test'
+  ...
+# Subtest: Spoils freeze the field, apply once, stack through the run and reset on restart
+ok 38 - Spoils freeze the field, apply once, stack through the run and reset on restart
+  ---
+  duration_ms: 7.992
+  type: 'test'
+  ...
+1..38
+# tests 38
+# suites 0
+# pass 38
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 194.6132
+TAP version 13
+# Subtest: All camp upgrades appear once under the six original tabs with two additions per tab
+ok 1 - All camp upgrades appear once under the six original tabs with two additions per tab
+  ---
+  duration_ms: 1.7414
+  type: 'test'
+  ...
+# Subtest: Advanced camp upgrades match the displayed tiers, price and cap for all batch sizes
+ok 2 - Advanced camp upgrades match the displayed tiers, price and cap for all batch sizes
+  ---
+  duration_ms: 7.3053
+  type: 'test'
+  ...
+# Subtest: Commander and magic upgrades affect damage, losses, archery, reserves and boss fights
+ok 3 - Commander and magic upgrades affect damage, losses, archery, reserves and boss fights
+  ---
+  duration_ms: 5.4436
+  type: 'test'
+  ...
+# Subtest: Rank boundaries have no gaps, including beyond twenty hours
+ok 4 - Rank boundaries have no gaps, including beyond twenty hours
+  ---
+  duration_ms: 1.8906
+  type: 'test'
+  ...
+# Subtest: Short defeats, restarts and partial ranks improve subsequent shots
+ok 5 - Short defeats, restarts and partial ranks improve subsequent shots
+  ---
+  duration_ms: 6.1892
+  type: 'test'
+  ...
+# Subtest: Crediting on pause, retreat, background and boss rewards is idempotent
+ok 6 - Crediting on pause, retreat, background and boss rewards is idempotent
+  ---
+  duration_ms: 4.1629
+  type: 'test'
+  ...
+# Subtest: Twenty-second marches level up in combat, a missed boss stops merit
+ok 7 - Twenty-second marches level up in combat, a missed boss stops merit
+  ---
+  duration_ms: 12.7466
+  type: 'test'
+  ...
+# Subtest: Fronts require actual victories, skip no rewards into the wallet, and keep earlier routes open
+ok 8 - Fronts require actual victories, skip no rewards into the wallet, and keep earlier routes open
+  ---
+  duration_ms: 8.7297
+  type: 'test'
+  ...
+# Subtest: All 24 campaign standards stack once and replaying fronts cannot duplicate them
+ok 9 - All 24 campaign standards stack once and replaying fronts cannot duplicate them
+  ---
+  duration_ms: 1.8698
+  type: 'test'
+  ...
+# Subtest: Supply trips pay exactly once at four victories and retain the selected forward camp
+ok 10 - Supply trips pay exactly once at four victories and retain the selected forward camp
+  ---
+  duration_ms: 9.5164
+  type: 'test'
+  ...
+# Subtest: Beyond 120 troops, power increases without increasing the same boss health
+ok 11 - Beyond 120 troops, power increases without increasing the same boss health
+  ---
+  duration_ms: 1.3143
+  type: 'test'
+  ...
+# Subtest: Each weapon affects live combat, costs are additive, caps and failed purchases preserve balances
+ok 12 - Each weapon affects live combat, costs are additive, caps and failed purchases preserve balances
+  ---
+  duration_ms: 1.0848
+  type: 'test'
+  ...
+# Subtest: Breakthroughs, level milestones and active banners stack on projectiles
+ok 13 - Breakthroughs, level milestones and active banners stack on projectiles
+  ---
+  duration_ms: 1.4711
+  type: 'test'
+  ...
+# Subtest: A depleted legion revives once, then fully resets for a new run
+ok 14 - A depleted legion revives once, then fully resets for a new run
+  ---
+  duration_ms: 1.2438
+  type: 'test'
+  ...
+# Subtest: Late bosses move, remain hittable and consume the armor break on one hit only
+ok 15 - Late bosses move, remain hittable and consume the armor break on one hit only
+  ---
+  duration_ms: 2.4074
+  type: 'test'
+  ...
+# Subtest: V3 migration is conservative and V4 restores merit, upgrades, front and old collection
+ok 16 - V3 migration is conservative and V4 restores merit, upgrades, front and old collection
+  ---
+  duration_ms: 1.263
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 83.6371

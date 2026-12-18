@@ -1,0 +1,17 @@
+{
+  "name": "王国远征 · 奇幻军团",
+  "short_name": "王国远征",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#e9d7ae",
+  "theme_color": "#e9d7ae",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
